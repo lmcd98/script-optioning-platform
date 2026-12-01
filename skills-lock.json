@@ -1,0 +1,365 @@
+{
+  "version": 2,
+  "skills": {
+    "algorithmic-color-palette": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/algorithmic-color-palette/SKILL.md",
+      "computedHash": "a377878a3835eae143755b767e3a255796a198fe64a058cbd12c5ee3493d49e6",
+      "installMode": "copy"
+    },
+    "app-shell": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/app-shell/SKILL.md",
+      "computedHash": "ecc4528106d348ff32bd75bee077aa657752751d0a959e96926f43169e87c2e7",
+      "installMode": "copy"
+    },
+    "authentic-product-representation": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/authentic-product-representation/SKILL.md",
+      "computedHash": "ab4a43f512ed30de47d32a43282d5f093544c12282d70cad73fa7380a52d0995",
+      "installMode": "copy"
+    },
+    "brand-visual-language": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/brand-visual-language/SKILL.md",
+      "computedHash": "bb9028075a107a6d73379fd4dbaa3da7c199a2c39d8f54558c6bc7d46a35d42b",
+      "installMode": "copy"
+    },
+    "button-states": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/button-states/SKILL.md",
+      "computedHash": "a5a46731fa5f51cbf6635c7c5a97db58697d097ed640bf5de42739f6f0dbd511",
+      "installMode": "copy"
+    },
+    "clone-website": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/clone-website/SKILL.md",
+      "computedHash": "9c644eaed507a1edcfec122c0fe81ab0e0c528d9874a24af2aab7a27adf831d9",
+      "installMode": "copy"
+    },
+    "color-mode-and-theme": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/color-mode-and-theme/SKILL.md",
+      "computedHash": "a65f3a7644fc5138d66f5a1b23fb6cd40d269a2a5fc049c7d54ff7128ff2280e",
+      "installMode": "copy"
+    },
+    "component-family-consistency": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/component-family-consistency/SKILL.md",
+      "computedHash": "13b0f51db7648cace15e668fede19ceea179c19e634743d1e1507a8abf63d389",
+      "installMode": "copy"
+    },
+    "coordinated-data-views": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/coordinated-data-views/SKILL.md",
+      "computedHash": "eb1cf8c04486065aac1a4f66398c32ffa8d0219e62a89576f5129f23fe7c7c0f",
+      "installMode": "copy"
+    },
+    "data-display-and-selection": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/data-display-and-selection/SKILL.md",
+      "computedHash": "2e8d7ca7234c5446c7f72faf1b1de7af0fdeef8216bb7df1465e14cc6bd74d3f",
+      "installMode": "copy"
+    },
+    "dembrandt": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/dembrandt/SKILL.md",
+      "computedHash": "c382d93526646e7e2c50906df56cd664830cef3342200ca532c60de60d82e13e",
+      "installMode": "copy"
+    },
+    "domain-expert-configuration": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/domain-expert-configuration/SKILL.md",
+      "computedHash": "616da7d28db0f5854a8a1fb179b3b6bafd0ec344b61a72f28fa87e8f48d3e4a0",
+      "installMode": "copy"
+    },
+    "elevation-and-depth": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/elevation-and-depth/SKILL.md",
+      "computedHash": "231078afbe71a3dec69ca787ee3b67342d0112ec7ed145a2afe28b6908b6db0d",
+      "installMode": "copy"
+    },
+    "extract-design": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/extract-design/SKILL.md",
+      "computedHash": "417a1e1a17df2cbb42247abe598bc59bb75b699783156765dd0c89b4d55f1336",
+      "installMode": "copy"
+    },
+    "form-design": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/form-design/SKILL.md",
+      "computedHash": "363f3cfc060395a0df674cea6776b1eeab2bdd2da5a2ebe036fa6804e8db290f",
+      "installMode": "copy"
+    },
+    "generate-ui-from-brand": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/generate-ui-from-brand/SKILL.md",
+      "computedHash": "d60cba5b4d3243cab64dd5e30bc7792c78ee2becdd7ab9a2d6fe53aabbece656",
+      "installMode": "copy"
+    },
+    "gestalt-ui-organisation": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/gestalt-ui-organisation/SKILL.md",
+      "computedHash": "a6afac79ba1a8aa69f83feca89c09e84f7f725e11bd4c0bd4c4be4a1885dc070",
+      "installMode": "copy"
+    },
+    "global-toolbar-controls": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/global-toolbar-controls/SKILL.md",
+      "computedHash": "ba3c4411a2b0300878f412f883fb1109ee6b03b3c88eca4112f5b8eb76ce2353",
+      "installMode": "copy"
+    },
+    "information-architecture": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/information-architecture/SKILL.md",
+      "computedHash": "c489c283b54929c753c91447d5bece6bacb4dfd926d97dffadeb6cf53dee1447",
+      "installMode": "copy"
+    },
+    "layout-paradigms-and-consistency": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/layout-paradigms-and-consistency/SKILL.md",
+      "computedHash": "9dc2cee8c01affa6d0a2c7a91e78e15a2e53c70135bdc3aa442db1de5c042763",
+      "installMode": "copy"
+    },
+    "loading-states-and-perceived-performance": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/loading-states-and-perceived-performance/SKILL.md",
+      "computedHash": "9c07e041955b91cde44d9267e4f435d5ae5f224c59a41475ca976a753d715ff0",
+      "installMode": "copy"
+    },
+    "marketing-vs-product-system": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/marketing-vs-product-system/SKILL.md",
+      "computedHash": "03ba5f72d1de57ee1c7e6f4f3e07aa40e8b579d3f5152ceafc834d4501917363",
+      "installMode": "copy"
+    },
+    "micro-interactions": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/micro-interactions/SKILL.md",
+      "computedHash": "1201af8a56a0ae7f63bee5efc0ec9479d6764bbffc592e0086b9962a039b1255",
+      "installMode": "copy"
+    },
+    "modal-and-overlay-patterns": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/modal-and-overlay-patterns/SKILL.md",
+      "computedHash": "083808167a3931222ce2b9e7cda620cdcdc59600fc5ce86f32a559f043c9f72d",
+      "installMode": "copy"
+    },
+    "modular-scale-typography": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/modular-scale-typography/SKILL.md",
+      "computedHash": "5b9b83ef36c1e3a9566ff8c716b4369628c39dc3c2a6914f9972d6378dfd60e2",
+      "installMode": "copy"
+    },
+    "motion-and-storytelling": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/motion-and-storytelling/SKILL.md",
+      "computedHash": "4e1120d4d1de7ad54189ca479c36aa96e1ff3dac345930b5e6a427176b6d1565",
+      "installMode": "copy"
+    },
+    "nielsen-usability-heuristics": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/nielsen-usability-heuristics/SKILL.md",
+      "computedHash": "e6f8af65a99f335beaf6ea63f6162211a5733d982c05b2acf0263dee2014e9a3",
+      "installMode": "copy"
+    },
+    "notifications-and-recovery": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/notifications-and-recovery/SKILL.md",
+      "computedHash": "81810cafe9c6425220be442d376fad9250f392bc79e539e84f4c2551fcc0b7a2",
+      "installMode": "copy"
+    },
+    "operational-expert-tool-ui": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/operational-expert-tool-ui/SKILL.md",
+      "computedHash": "3f46561ef513b4f335f9c227732d6da9a9ec59aaa6d2ee16764c168d866565ea",
+      "installMode": "copy"
+    },
+    "performance-and-web-vitals": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/performance-and-web-vitals/SKILL.md",
+      "computedHash": "544c7c21c46963b96917cda83fb492bad4a94840755a808af16803dc5c9f4fd5",
+      "installMode": "copy"
+    },
+    "real-world-metaphors": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/real-world-metaphors/SKILL.md",
+      "computedHash": "1931293896e906632964dea40687ce31fa3eff3ec6017c83d4da0f6ae66fa31b",
+      "installMode": "copy"
+    },
+    "repeated-component-alignment": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/repeated-component-alignment/SKILL.md",
+      "computedHash": "204e8216de72933b1bf8cdb136275f1d0be34bed406b51d157c4041b55ee8e5d",
+      "installMode": "copy"
+    },
+    "responsive-paradigms": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/responsive-paradigms/SKILL.md",
+      "computedHash": "b609d81c27358a75313629d3f12786e109d15cd607e763564666fa044a37e1a1",
+      "installMode": "copy"
+    },
+    "scroll-areas": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/scroll-areas/SKILL.md",
+      "computedHash": "6032d644c3a152c41dfd6afc8facf14050bec311497c2eafafca2b187476cfc8",
+      "installMode": "copy"
+    },
+    "semantic-html-and-seo": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/semantic-html-and-seo/SKILL.md",
+      "computedHash": "3a8479accd2ab744ef9026f81604e0dd756afeb182188f3577b60c82395bb9a7",
+      "installMode": "copy"
+    },
+    "sizing-units": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/sizing-units/SKILL.md",
+      "computedHash": "7519cbe9c3ab4501185609ebe02a85a178811fe0efe2764cbda65c2f5c83edc3",
+      "installMode": "copy"
+    },
+    "status-colors-and-errors": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/status-colors-and-errors/SKILL.md",
+      "computedHash": "93703af5b6f007cbdcdd0fcd1e6194f56bd10326608c71b6791424ecd572c0cf",
+      "installMode": "copy"
+    },
+    "sticky-and-fixed-elements": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/sticky-and-fixed-elements/SKILL.md",
+      "computedHash": "6ec67ea23519a6ae09e2847a3c825536aaee020e7599c4dfb6fa6bc78d3a077c",
+      "installMode": "copy"
+    },
+    "surface-separation": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/surface-separation/SKILL.md",
+      "computedHash": "711deded3b2f60fe6de3be098564657a8a8bbcb7a6f640af4c3feadd62188af0",
+      "installMode": "copy"
+    },
+    "tab-navigation": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/tab-navigation/SKILL.md",
+      "computedHash": "19f2b8911d00019156572a7c8a1ad2f4267b4c3b9f4e88f69c3809c9fc34814a",
+      "installMode": "copy"
+    },
+    "ui-context-and-scope": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/ui-context-and-scope/SKILL.md",
+      "computedHash": "77a68b9d5269d489379773f4eafeae8af7e58cd7496763602e474e66e534bc0f",
+      "installMode": "copy"
+    },
+    "ui-density": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/ui-density/SKILL.md",
+      "computedHash": "8ecb31d841a4d0855bd526c6859860bc4db4b30d585025e08a9f75e2281c1ec3",
+      "installMode": "copy"
+    },
+    "user-flows-and-guided-paths": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/user-flows-and-guided-paths/SKILL.md",
+      "computedHash": "306d077945985b6509b4681ae336818ce2c037db0066baf096b2eabe49fa44c2",
+      "installMode": "copy"
+    },
+    "visual-emphasis-and-hierarchy": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/visual-emphasis-and-hierarchy/SKILL.md",
+      "computedHash": "1a96f1e31e651e0c0a12c9a5b5674cacde324b49451b7e4d5769e4501fcec412",
+      "installMode": "copy"
+    },
+    "wcag-accessibility": {
+      "source": "dembrandt/dembrandt-skills",
+      "commit": "3266342a8c588023d719e27abb4960aa5dcd232a",
+      "sourceType": "github",
+      "skillPath": "skills/wcag-accessibility/SKILL.md",
+      "computedHash": "a1b615379c5e0124ebdc82caebebb23808d46621d284ec3260c6ee4aced20e37",
+      "installMode": "copy"
+    }
+  }
+}
